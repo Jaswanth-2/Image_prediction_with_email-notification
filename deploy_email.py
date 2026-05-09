@@ -14,9 +14,9 @@ camera = cv2.VideoCapture(0)
 np.set_printoptions(suppress=True)
 
 # Email config
-EMAIL_ADDRESS = "dharaneeshj8@gmail.com"       # Your email
-EMAIL_PASSWORD = "ybvxfiyltlwlqozy"           # Use app password if 2FA is enabled
-TO_EMAIL = "asgaurdsaviour@gmail.com"             # Recipient email
+EMAIL_ADDRESS = "sender email"       # Your email
+EMAIL_PASSWORD = "your pass"           # Use app password if 2FA is enabled
+TO_EMAIL = "reciver email"             # Recipient email
 
 # Helper function to send email
 def send_email(predicted_class):
